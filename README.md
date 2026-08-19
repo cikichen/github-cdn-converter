@@ -1,3 +1,5 @@
+
+
 # GitHub Raw Link to CDN Converter
 
 This project provides a web application to convert GitHub raw file links to various CDN formats. The app supports predefined CDN templates and allows users to add custom CDN templates.
@@ -66,7 +68,7 @@ Open your browser and go to `http://localhost:3000` to see the app in action.
 1. Enter your GitHub raw link in the input field.
 2. The app will automatically generate the corresponding CDN links.
 3. Add custom CDN templates if needed.
-4. Copy the generated CDN links by clicking on them.
+4. Copy the generated CDN links by clicking the Copy button next to them.
 
 ## Adding Custom CDN Templates
 
